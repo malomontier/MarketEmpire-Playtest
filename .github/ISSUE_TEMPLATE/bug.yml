@@ -1,0 +1,31 @@
+name: Signaler un bug
+description: Décrire un problème reproductible dans la bêta de Market Empire
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version testée
+      placeholder: "Ex. : bêta Windows Lot 2 (20 décembre 2026)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire le problème
+      description: Précise si tu as commencé une nouvelle partie ou repris une sauvegarde.
+      placeholder: "1. Ouvrir …\n2. Faire …\n3. Le problème apparaît …"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Résultat observé et résultat attendu
+      description: Les tickets sont publics. Masque les informations personnelles sur tes captures et ne joins pas de sauvegarde ou de journal complet.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Configuration Windows (facultatif)
+      placeholder: "Carte graphique, version de Windows et résolution si utiles"
