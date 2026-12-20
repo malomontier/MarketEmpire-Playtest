@@ -7,7 +7,7 @@
 
 Tu reprends un supermarché abandonné. Remets le local en état, commande tes produits, garnis les rayons et accueille tes premiers clients. À terme, l’objectif est de transformer ce premier magasin en centre commercial.
 
-**[Télécharger la bêta Windows](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220)** · **[Bande-annonce (1 min 12)](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/bande-annonce-20261219)** · [Voir le post de Malo sur X](https://x.com/MALO22069057/status/2134320892549501054?s=20)
+**[Télécharger la bêta Windows (ZIP unique)](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing)** · **[Bande-annonce (1 min 12)](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/bande-annonce-20261219)** · [Voir le post de Malo sur X](https://x.com/MALO22069057/status/2134320892549501054?s=20)
 
 ## Le jeu en images
 
@@ -23,11 +23,13 @@ Tu reprends un supermarché abandonné. Remets le local en état, commande tes p
 *Plans de la bande-annonce de développement, tournée dans Unreal Engine.*
 
 ## Télécharger et jouer
-1. Dans **Assets**, télécharge les deux ZIP : **1-Jeu** et **2-Donnees**. Les archives « Source code » ne contiennent pas le jeu.
-2. Extrais les deux dans **le même dossier vide**. Accepte de fusionner les dossiers.
-3. Lance **MarketEmpire.exe** à la racine. Pas besoin d’installer ou d’ouvrir Unreal Editor.
+1. [Télécharge le ZIP unique pour Windows (2,18 Go)](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing).
+2. Extrais le ZIP dans **un dossier vide**.
+3. Lance **MarketEmpire.exe** à la racine. Pas besoin d’ouvrir Unreal Editor ni de déplacer l’exécutable.
 
-Les deux téléchargements totalisent environ 2,18 Go. Garde l’arborescence complète : ne déplace pas l’exécutable seul.
+Google Drive peut indiquer que le fichier est trop volumineux pour son analyse antivirus.
+
+**Alternative :** [télécharger les deux ZIP GitHub](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220), **1-Jeu** et **2-Donnees**, puis les extraire dans le même dossier. Les archives « Source code » ne contiennent pas le jeu.
 
 ## Quoi tester ?
 - Comprends-tu quoi faire en arrivant devant le magasin, sans te faire guider ?
