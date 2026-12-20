@@ -1,4 +1,6 @@
 # Market Empire
+
+**[Ouvrir la vitrine Malo Games](https://malomontier.github.io/MarketEmpire-Playtest/)**
 ![Market Empire — couverture officielle de la bande-annonce](medias/couverture-market-empire.jpg)
 
 **Malo Games · Simulation de gestion · Bêta Windows en français**
