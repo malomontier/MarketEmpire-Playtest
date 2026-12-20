@@ -1,11 +1,26 @@
 # Market Empire
-**Malo Games · Bêta de développement · Windows 64 bits · Français**
+![Market Empire — couverture officielle de la bande-annonce](medias/couverture-market-empire.jpg)
+
+**Malo Games · Simulation de gestion · Bêta Windows en français**
 
 Tu reprends un supermarché abandonné. Remets le local en état, commande tes produits, garnis les rayons et accueille tes premiers clients. À terme, l’objectif est de transformer ce premier magasin en centre commercial.
 
-## Télécharger et jouer
-**[Télécharger la bêta Windows – Lot 2](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220)**
+**[Télécharger la bêta Windows](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220)** · **[Bande-annonce (1 min 12)](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/bande-annonce-20261219)** · [Voir le post de Malo sur X](https://x.com/MALO22069057/status/2134320892549501054?s=20)
 
+## Le jeu en images
+
+### Trouver ton magasin dans le Quartier des Halles
+![Rue pavée bordée de boutiques, avec des piétons et une voiture devant les Halles](medias/quartier-des-halles.png)
+
+### Remettre le local en état
+![Vue à la première personne, vibreur à carrelage en main pendant la rénovation](medias/renovation.png)
+
+### Servir tes premiers clients
+![Rendu de monnaie dans le tiroir de caisse, en vue à la première personne](medias/caisse.png)
+
+*Captures en jeu d’une version de développement (Quartier19). Le trailer est un montage réalisé dans le moteur.*
+
+## Télécharger et jouer
 1. Dans **Assets**, télécharge les deux ZIP : **1-Jeu** et **2-Donnees**. Les archives « Source code » ne contiennent pas le jeu.
 2. Extrais les deux dans **le même dossier vide**. Accepte de fusionner les dossiers.
 3. Lance **MarketEmpire.exe** à la racine. Pas besoin d’installer ou d’ouvrir Unreal Editor.
