@@ -2,7 +2,7 @@
 
 **20 décembre 2026 · `MarketEmpire-Integre-261220-01` · Unreal Engine 5.9 · Win64 Development**
 
-Ce rapport concerne **l’export local Intégré**, et non le ZIP **Lot 2** de la vitrine. Il rend compte d’une seconde passe de tests automatisés sur le jeu assemblé, sans ouvrir l’éditeur, avec des profils de sauvegarde isolés. Les tests graphiques utilisent DirectX 12. Les cadences fixes d’automatisation ne sont pas des mesures de FPS.
+Ce rapport concerne **l’export Intégré**, distribué comme **1.2 Bêta** sur la vitrine, et non l’ancienne bêta Lot 2. Il rend compte d’une seconde passe de tests automatisés sur le jeu assemblé, sans ouvrir l’éditeur, avec des profils de sauvegarde isolés. Les tests graphiques utilisent DirectX 12. Les cadences fixes d’automatisation ne sont pas des mesures de FPS.
 
 ## Résultat : 19 contrôles réussis, 2 en échec
 
@@ -24,4 +24,4 @@ Lors des essais ciblés de caisse à 30 et à 60 images simulées par seconde, l
 
 Testé sur le PC de développement : Windows 11, Core i7‑12700K, RTX 3080 10 Go et 32 Go de RAM. La série ne certifie pas les performances sur d’autres PC, les visites VIP en carrière, ni 60 FPS avec 64 clients actifs. Le [relevé de performances à 1080p Épique](../README.md#configuration-et-performances) est séparé de ces tests.
 
-Le téléchargement public et sa version n’ont pas changé.
+[Télécharger la 1.2 Bêta (ZIP Windows)](https://drive.google.com/file/d/1TyeoZvTe49uDm_OcGE7QvjLu65aQXsBF/view?usp=sharing).
