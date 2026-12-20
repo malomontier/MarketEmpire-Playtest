@@ -31,6 +31,19 @@ Google Drive peut indiquer que le fichier est trop volumineux pour son analyse a
 
 **Alternative :** [télécharger les deux ZIP GitHub](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220), **1-Jeu** et **2-Donnees**, puis les extraire dans le même dossier. Les archives « Source code » ne contiennent pas le jeu.
 
+## Configuration et performances
+
+**PC de développement et de test :** Windows 11, Intel Core i7‑12700K, GeForce RTX 3080 (10 Go), 32 Go de RAM et SSD NVMe. Jeu développé avec Unreal Engine 5.9.
+
+Mesures du 20 décembre 2026 sur la **version intégrée de développement `MarketEmpire-Integre-261220-01`**, pas sur le ZIP Lot 2 actuellement en téléchargement. DirectX 12, 1080p Épique, TSR à 100 %, Lumen actif, sans V-Sync. Parcours de test de 35 s par scène, jusqu’à dix clients en magasin.
+
+| Profil à 1080p Épique | Rue (FPS moyens) | Magasin (FPS moyens) | Temps d’image P99 en magasin |
+| --- | ---: | ---: | ---: |
+| Ray tracing matériel activé | 70,6 | 50,3 | 23,8 ms |
+| Ray tracing matériel désactivé | 67,4 | 47,1 | 25,2 ms |
+
+Sur cette RTX 3080, privilégie le **ray tracing matériel en 1080p Épique** si tu veux la qualité visuelle : c’est le plus rapide des deux profils mesurés. Aucun des deux ne tient 60 FPS en magasin. Le profil sans ray tracing matériel réduit le pic de mémoire vidéo de 260 Mio en magasin (5 203 contre 5 463 Mio, toutes applications comprises). Le 1080p Équilibré, le 1440p et la configuration minimale restent à valider.
+
 ## Quoi tester ?
 - Comprends-tu quoi faire en arrivant devant le magasin, sans te faire guider ?
 - Les outils de rénovation et les interactions du magasin se comportent-ils comme prévu ?
