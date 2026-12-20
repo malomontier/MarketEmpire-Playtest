@@ -7,7 +7,7 @@
 
 Tu reprends un supermarché abandonné. Remets le local en état, commande tes produits, garnis les rayons et accueille tes premiers clients. À terme, l’objectif est de transformer ce premier magasin en centre commercial.
 
-**[Télécharger la bêta Windows (ZIP unique)](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing)** · **[Bande-annonce (1 min 12)](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/bande-annonce-20261219)** · [Voir le post de Malo sur X](https://x.com/MALO22069057/status/2134320892549501054?s=20)
+**[Télécharger Market Empire 1.2 Bêta (ZIP unique)](https://drive.google.com/file/d/1TyeoZvTe49uDm_OcGE7QvjLu65aQXsBF/view?usp=sharing)** · **[Bande-annonce (1 min 12)](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/bande-annonce-20261219)** · [Voir le post de Malo sur X](https://x.com/MALO22069057/status/2134320892549501054?s=20)
 
 ## Le jeu en images
 
@@ -22,20 +22,26 @@ Tu reprends un supermarché abandonné. Remets le local en état, commande tes p
 
 *Plans de la bande-annonce de développement, tournée dans Unreal Engine.*
 
+## 1.2 Bêta · 20 décembre 2026
+
+Nouvelle cloison de la réserve, première mise en rayon, primeur, nouveaux modèles de clients et HUD Architecte. Le parcours de vente et la reprise au Jour 2 ont passé leur test. [Bilan de validation et défauts connus](docs/validation-market-empire-integre-261220-01.md).
+
+**SHA-256 du ZIP :** `a26518023769800deb12ff99020e262a9cc7e23dd1a8c523f3ac7d65ce2c76b8`
+
 ## Télécharger et jouer
-1. [Télécharge le ZIP unique pour Windows (2,18 Go)](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing).
+1. [Télécharge le ZIP unique 1.2 Bêta pour Windows (2,24 Go)](https://drive.google.com/file/d/1TyeoZvTe49uDm_OcGE7QvjLu65aQXsBF/view?usp=sharing).
 2. Extrais le ZIP dans **un dossier vide**.
 3. Lance **MarketEmpire.exe** à la racine. Pas besoin d’ouvrir Unreal Editor ni de déplacer l’exécutable.
 
 Google Drive peut indiquer que le fichier est trop volumineux pour son analyse antivirus.
 
-**Alternative :** [télécharger les deux ZIP GitHub](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220), **1-Jeu** et **2-Donnees**, puis les extraire dans le même dossier. Les archives « Source code » ne contiennent pas le jeu.
+**Archive Lot 2 :** [ZIP unique Lot 2](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing) ou [les deux ZIP GitHub](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220). Les archives « Source code » de GitHub ne contiennent pas le jeu.
 
 ## Configuration et performances
 
 **PC de développement et de test :** Windows 11, Intel Core i7‑12700K, GeForce RTX 3080 (10 Go), 32 Go de RAM et SSD NVMe. Jeu développé avec Unreal Engine 5.9.
 
-Mesures du 20 décembre 2026 sur la **version intégrée de développement `MarketEmpire-Integre-261220-01`**, pas sur le ZIP Lot 2 actuellement en téléchargement. DirectX 12, 1080p Épique, TSR à 100 %, Lumen actif, sans V-Sync. Parcours de test de 35 s par scène, jusqu’à dix clients en magasin.
+Mesures du 20 décembre 2026 sur la **version intégrée de développement `MarketEmpire-Integre-261220-01`**, correspondant au ZIP 1.2 Bêta ci-dessus. DirectX 12, 1080p Épique, TSR à 100 %, Lumen actif, sans V-Sync. Parcours de test de 35 s par scène, jusqu’à dix clients en magasin.
 
 | Profil à 1080p Épique | Rue (FPS moyens) | Magasin (FPS moyens) | Temps d’image P99 en magasin |
 | --- | ---: | ---: | ---: |
