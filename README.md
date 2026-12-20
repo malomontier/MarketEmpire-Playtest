@@ -44,6 +44,8 @@ Mesures du 20 décembre 2026 sur la **version intégrée de développement `Mark
 
 Sur cette RTX 3080, privilégie le **ray tracing matériel en 1080p Épique** si tu veux la qualité visuelle : c’est le plus rapide des deux profils mesurés. Aucun des deux ne tient 60 FPS en magasin. Le profil sans ray tracing matériel réduit le pic de mémoire vidéo de 260 Mio en magasin (5 203 contre 5 463 Mio, toutes applications comprises). Le 1080p Équilibré, le 1440p et la configuration minimale restent à valider.
 
+[Consulter le bilan des 21 contrôles de l’export Intégré](docs/validation-market-empire-integre-261220-01.md)
+
 ## Quoi tester ?
 - Comprends-tu quoi faire en arrivant devant le magasin, sans te faire guider ?
 - Les outils de rénovation et les interactions du magasin se comportent-ils comme prévu ?
