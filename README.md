@@ -35,8 +35,6 @@ Nouvelle cloison de la réserve, première mise en rayon, primeur, nouveaux mod�
 
 Google Drive peut indiquer que le fichier est trop volumineux pour son analyse antivirus.
 
-**Archive Lot 2 :** [ZIP unique Lot 2](https://drive.google.com/file/d/1LWMZcR-VmF5muPM6ixF2Vm7U1P1QghQ9/view?usp=sharing) ou [les deux ZIP GitHub](https://github.com/malomontier/MarketEmpire-Playtest/releases/tag/beta-lot2-20261220). Les archives « Source code » de GitHub ne contiennent pas le jeu.
-
 ## Configuration et performances
 
 **PC de développement et de test :** Windows 11, Intel Core i7‑12700K, GeForce RTX 3080 (10 Go), 32 Go de RAM et SSD NVMe. Jeu développé avec Unreal Engine 5.9.
