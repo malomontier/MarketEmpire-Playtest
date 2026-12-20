@@ -12,15 +12,15 @@ Tu reprends un supermarché abandonné. Remets le local en état, commande tes p
 ## Le jeu en images
 
 ### Trouver ton magasin dans le Quartier des Halles
-![Rue pavée bordée de boutiques, avec des piétons et une voiture devant les Halles](medias/quartier-des-halles.png)
+![La devanture du magasin éclairée, avec des clients à l’entrée](docs/media/devanture.jpg)
 
 ### Remettre le local en état
-![Vue à la première personne, vibreur à carrelage en main pendant la rénovation](medias/renovation.png)
+![Application de l’enduit sur un mur du local, en vue à la première personne](docs/media/renover.jpg)
 
 ### Servir tes premiers clients
-![Rendu de monnaie dans le tiroir de caisse, en vue à la première personne](medias/caisse.png)
+![Un client présente sa carte au terminal de la caisse](docs/media/caisse.jpg)
 
-*Captures en jeu d’une version de développement (Quartier19). Le trailer est un montage réalisé dans le moteur.*
+*Plans de la bande-annonce de développement, tournée dans Unreal Engine.*
 
 ## Télécharger et jouer
 1. Dans **Assets**, télécharge les deux ZIP : **1-Jeu** et **2-Donnees**. Les archives « Source code » ne contiennent pas le jeu.
