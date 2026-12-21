@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Version testée
-      placeholder: "Ex. : bêta Windows Lot 2 (20 décembre 2026)"
+      placeholder: "Version indiquée sur la page de téléchargement"
     validations:
       required: true
   - type: textarea
