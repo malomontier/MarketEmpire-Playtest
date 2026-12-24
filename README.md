@@ -46,7 +46,16 @@ Mesures du 20 décembre 2026 sur la **version intégrée de développement `Mark
 | Ray tracing matériel activé | 70,6 | 50,3 | 23,8 ms |
 | Ray tracing matériel désactivé | 67,4 | 47,1 | 25,2 ms |
 
-Sur cette RTX 3080, privilégie le **ray tracing matériel en 1080p Épique** si tu veux la qualité visuelle : c’est le plus rapide des deux profils mesurés. Aucun des deux ne tient 60 FPS en magasin. Le profil sans ray tracing matériel réduit le pic de mémoire vidéo de 260 Mio en magasin (5 203 contre 5 463 Mio, toutes applications comprises). Le 1080p Équilibré, le 1440p et la configuration minimale restent à valider.
+Sur cette RTX 3080, privilégie le **ray tracing matériel en 1080p Épique** si tu veux la qualité visuelle : c’est le plus rapide des deux profils mesurés. Aucun des deux ne tient 60 FPS en magasin. Le profil sans ray tracing matériel réduit le pic de mémoire vidéo de 260 Mio en magasin (5 203 contre 5 463 Mio, toutes applications comprises). La configuration minimale reste à valider.
+
+**Mesures complémentaires du 24 décembre 2026** (même export 1.2 Bêta, même parcours de 35 s par scène, DirectX 12 hors écran, Lumen et ray tracing matériel actifs, réglages Épiques hors échelle TSR, sans V-Sync ni résolution dynamique).
+
+| Résolution · profil TSR | Rue (FPS moyens / 1 % bas) | Magasin (FPS moyens / 1 % bas) | Pic VRAM en magasin |
+| --- | ---: | ---: | ---: |
+| 1920 × 1080 · Équilibré (58,3 %) | 51,1 / 22,6 | 42,1 / 6,9 | 4 615 Mio |
+| 2560 × 1440 · Qualité (66,7 %) | 43,6 / 14,0 | 47,4 / 20,8 | 5 416 Mio |
+
+Le 1 % bas est calculé à partir de la moyenne des durées du 1 % d’images les plus lentes, convertie en FPS. Le test 1080p du 24 décembre comprend une saccade de 1,03 s en magasin ; il ne démontre pas un gain avec le TSR Équilibré. Mesures ponctuelles à des dates différentes : pas de classement de performances garanti entre les profils. Aucun profil testé n’atteint 60 FPS moyens en magasin. VRAM totale du système ; ces relevés de cadence moteur ne certifient pas les FPS affichés ni la latence.
 
 [Consulter le bilan des 21 contrôles de l’export Intégré](docs/validation-market-empire-integre-261220-01.md)
 
